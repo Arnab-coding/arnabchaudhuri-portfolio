@@ -1,0 +1,1 @@
+const form=document.querySelector('#contact-form');if(form){form.addEventListener('submit',e=>{e.preventDefault();const status=document.querySelector('#form-status');status.textContent='The enquiry form needs a secure email-service endpoint before it can send messages. Please use the email link below for now.';status.setAttribute('role','status')})}
